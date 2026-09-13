@@ -1,32 +1,36 @@
-# Hi 👋, I'm Muhammed Fahim 
+# Hi, I'm Muhammed Fahim 👋
 
-🎓 MSc in Data Science (University of Salford, UK) | BTech in Information Technology (CUSAT, India)  
-💡 Passionate about Data Science, Machine Learning, and AI-driven problem solving  
-🌍 Currently based in the UK  
+🎓 MSc Data Science, University of Salford (UK) — graduated 2026
+🎓 BTech in Information Technology, CUSAT (India)
+📍 Based in Wigan, UK
 
----
+I build interpretable machine learning models and BI tooling. Most recently: an MSc dissertation with industry partner **Fildata**, predicting credit risk grades on LendingClub loan data.
 
-### 🔭 What I'm Working On
-- Building data-driven projects (Retail Sales Prediction, Recommender Systems)  
-- Expanding my portfolio in **Data Science & ML**  
-- Exploring PySpark, SQL, and real-world predictive analytics  
+## 🔭 Featured work
 
----  
+| Project | What it does |
+|---|---|
+| [Credit Risk Grade Prediction](https://github.com/MUHAMMEDFAHIM-2/dissertation-credit-risk-modelling) | Interpretable multiclass ML (grades A–G) for LendingClub loans, with SHAP explainability — MSc dissertation with Fildata |
+| [LifeGPT](https://github.com/MUHAMMEDFAHIM-2/LifeGPT) | Deployed full-stack personal analytics app — habit tracking, prediction, and an LLM insight layer guardrailed against inventing statistics |
+| [NHS GP Prescribing Clustering](https://github.com/MUHAMMEDFAHIM-2/nhs-gp-prescribing-clustering) | Unsupervised clustering of NHS prescribing behaviour across 290 GP practices |
+| [British Airways Sentiment Analysis](https://github.com/MUHAMMEDFAHIM-2/british-airways-sentiment-analysis) | NLP sentiment analysis on airline customer reviews |
+| [UK Road Accident Severity Prediction](https://github.com/MUHAMMEDFAHIM-2/uk-road-accident-severity-prediction) | Classification modelling on national road safety data |
+| [Global Population Power BI Dashboard](https://github.com/MUHAMMEDFAHIM-2/global-population-powerbi-dashboard) | Star-schema BI dashboard with DAX |
 
-### 💼 Experience
-- **Intern @ Tata Elxsi, India** – Worked on automation for self-driving car simulations (Jan–Jun 2024)  
-- **Care Assistant @ Care At Home Group, UK** – Supporting individuals with empathy and professionalism (Jan 2025 – Dec 2025)  
-- **Care Assistant @ Home Instead, UK** – Supporting individuals with empathy and professionalism (Jan 2025 – Present)  
+More on my [portfolio site](https://muhammedfahim-2.github.io/portfolio).
 
----
+## 🛠️ Skills
 
-### 🛠️ Skills & Tools
-- **Languages & Libraries**: Python, SQL, Pandas, NumPy, Matplotlib, PySpark  
-- **ML & Analytics**: Scikit-learn, Recommender Systems, Predictive Analytics  
-- **Other**: Git/GitHub, Data Visualization 
+**Languages & Tools:** Python, SQL (T-SQL, Spark SQL), R, PySpark, Databricks, Power BI (DAX)
+**ML & Analytics:** scikit-learn, SHAP, predictive modelling, clustering, NLP
+**Other:** Git/GitHub, data visualisation
 
----
+## 💼 Experience
 
-### 📫 Connect with Me
-- LinkedIn: linkedin.com/in/muhammed-fahim-03209b1bb  
+- Intern @ Tata Elxsi, India — automated a testing procedure for autonomous vehicle training in CARLA (Jan–Jun 2024)
+- Care Assistant, UK (Jan 2025 – present) — alongside my studies
+
+## 📫 Connect
+
+- LinkedIn: [linkedin.com/in/muhammed-fahim-03209b1bb](https://linkedin.com/in/muhammed-fahim-03209b1bb)
 - Email: fahim2122002@gmail.com
