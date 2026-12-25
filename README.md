@@ -40,7 +40,7 @@
 
 ## 🌱 About me
 
-- 🎓 **MSc Data Science**, University of Salford, completed June 2026 with a grade of **68.8**.
+- 🎓 **MSc Data Science**, University of Salford, completed June 2026.
 - 🎓 **Bachelor of Technology in Information Technology**, CUSAT, India.
 - 🔬 My dissertation, completed with **Fildata**, explored interpretable credit risk grading using LendingClub data, reaching **macro F1 0.640** and **AUC 0.951**, with SHAP used to explain the model.
 - 💙 I have worked in care in Wigan and was named **Care Professional of the Month in January 2026** at Home Instead.
